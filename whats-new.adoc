@@ -244,7 +244,7 @@ Nesta versão, o NetApp Backup and Recovery apresenta os seguintes aprimoramento
 ** *Mais detalhes ao selecionar um volume de origem*: a lista de volumes agora exibe o tipo de volume, o estilo do volume, o tipo de SnapLock, a proteção existente e a integridade da proteção. A coluna Proteção existente está mais ampla, permitindo visualizar todos os indicadores de proteção (snapshot, replicação e backup).
 
 
-* *Suporte para proteger volumes hospedados em regiões do Azure na China*: agora você pode fazer backup de volumes ONTAP no Armazenamento de Blobs do Azure no Azure China (21Vianet). Esse suporte se aplica tanto ao Cloud Volumes ONTAP quanto aos sistemas ONTAP locais. As regiões do Azure Comercial e do Azure Governamental permanecem inalteradas.
+* *Suporte para proteção de volumes hospedados na região Azure China North 3*: agora você pode fazer backup de volumes ONTAP no Azure Blob storage na região Azure China North 3 (21Vianet). Esse suporte se aplica tanto ao Cloud Volumes ONTAP quanto aos sistemas ONTAP locais. As regiões Commercial Azure e Azure Government permanecem inalteradas.
 
 
 Para obter detalhes sobre como proteger as cargas de trabalho do ONTAP Volumes, consulte  https://docs.netapp.com/us-en/data-services-backup-recovery/prev-ontap-protect-overview.html["Saiba mais sobre a proteção de volumes do ONTAP com NetApp Backup e Recuperação"^].
@@ -1430,50 +1430,4 @@ Para obter mais informações, consulte a documentação do Azure:
 * https://azure.microsoft.com/en-us/blog/azure-government-top-secret-now-generally-available-for-us-national-security-missions/["Nuvem para missões do governo dos EUA"^]
 * https://azure.microsoft.com/en-us/explore/global-infrastructure/government/national-security["O Azure Government Secret"^]
 * https://azure.microsoft.com/en-us/blog/azure-government-top-secret-now-generally-available-for-us-national-security-missions["Azure Government Top Secret"^]
-
-
-
-
-[[01-september-2026]]
-== 01 de setembro de 2026
-
-
-
-[[storagegrid]]
-=== StorageGRID
-
-
-
-==== Suporte para StorageGRID 12.1
-
-Agora você pode gerenciar o StorageGRID 12.1 a partir do NetApp Console.
-
-https://docs.netapp.com/us-en/storage-management-storagegrid/task-administer-storagegrid.html["Aprenda a administrar o StorageGRID usando a visualização avançada no NetApp Console"].
-
-
-
-[[31-august-2026]]
-== 31 de agosto de 2026
-
-
-
-[[disaster-recovery]]
-=== Recuperação de desastres
-
-
-
-==== Gerenciamento de snapshots aprimorado do SnapMirror
-
-Agora você pode acionar o failover usando o snapshot mais recente, que é o método preferido quando você não está criando um novo snapshot.
-
-Ao selecionar uma linha de base de snapshot específica, os snapshots de transferência do SnapMirror ficam ocultos por padrão. Isso ocorre porque eles podem ser excluídos durante um failover, o que impossibilita reproteger a carga de trabalho após o failover devido a um erro de "nenhum snapshot comum encontrado". Você ainda pode usar esses snapshots, mas precisará concluir uma confirmação adicional para reconhecer o risco.
-
-Para obter mais informações, consulte link:https://docs.netapp.com/us-en/data-services-disaster-recovery/use/failover.html["Alternar para um local remoto"^].
-
-
-
-==== Outras melhorias
-
-* Pequenas melhorias foram feitas para aumentar a resiliência do fluxo de trabalho de failover de teste.
-* Um erro de validação ao adicionar um script foi corrigido.
 
