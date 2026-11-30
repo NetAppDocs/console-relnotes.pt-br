@@ -692,4 +692,11 @@
   <block id="ae836161166cd65fe60409dc6cb172a7" category="paragraph">O painel direito de um sistema Google Cloud NetApp Volumes permite que você visualize seus volumes e acesse o sistema a partir do NetApp Console.</block>
   <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">26 de novembro de 2026</block>
   <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*Suporte para proteção de volumes hospedados na região Azure China North 3*: agora você pode fazer backup de volumes ONTAP no Azure Blob storage na região Azure China North 3 (21Vianet). Esse suporte se aplica tanto ao Cloud Volumes ONTAP quanto aos sistemas ONTAP locais. As regiões Commercial Azure e Azure Government permanecem inalteradas.</block>
+  <block id="07c9285469e0d412a015459c6b074028" category="paragraph">Essas melhorias contribuem para a criação de volumes.</block>
+  <block id="db06a32f142ac68946cbfe43e40ea5c6" category="section-title">Crie um volume em um pool de storage Flex Unified</block>
+  <block id="60bd5f76d18d8f119896e7df8d58aaa0" category="paragraph">Você pode criar um volume em um pool de storage do Ready Flex Unified ONTAP no Volumes Explorer. Isso permite configurar o storage sem usar a CLI do ONTAP nem a API REST.</block>
+  <block id="bbed5b5f279448ff3707f24b0ddb68ca" category="paragraph">Escolha entre acesso a arquivos ou acesso a blocos. O acesso a blocos não estará disponível se volumes grandes estiverem habilitados para o pool de storage.</block>
+  <block id="168ef99913caccd5df9ddbfce408f0b5" category="paragraph">A criação do volume continua mesmo depois de você sair da página. Se a criação falhar, a falha aparecerá no Tracker.</block>
+  <block id="12a1786882105e20526753ae3c176f5b" category="paragraph"><block ref="12a1786882105e20526753ae3c176f5b" category="inline-link-macro-rx"></block></block>
+  <block id="c0fdb6f406322afcc6afc64d24f54e27" category="section-title">27 de novembro de 2026</block>
 </blocks>
