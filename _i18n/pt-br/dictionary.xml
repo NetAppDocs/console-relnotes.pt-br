@@ -134,14 +134,6 @@
   <block id="c85cd7cc7711f70f8bc51d35495063e2" category="section-title">Aprimoramento das cargas de trabalho do Oracle Database</block>
   <block id="76665439cf119912213e2021a654bd03" category="inline-link">Saiba mais sobre como proteger as cargas de trabalho do Oracle Database com NetApp Backup and Recovery</block>
   <block id="883ef32320e466646eafa77fe6544695" category="paragraph">Para obter detalhes sobre como proteger cargas de trabalho do Oracle Database, consulte <block ref="ceba14b704f10c1caedce91a9e3962ca" category="inline-link-rx"></block>.</block>
-  <block id="9775ec01b640ec37d790fc80fcd304fa" category="doc">Suporte do Cloud Volumes ONTAP nas regiões Azure Secret e Top Secret (prévia privada)</block>
-  <block id="71220dfc0ef52806d7063323e20a8d01" category="paragraph">O Cloud Volumes ONTAP agora oferece suporte à implantação nas regiões Azure Government Secret e Top Secret em prévia privada. Essa funcionalidade estende o Cloud Volumes ONTAP aos ambientes classificados do Azure da Microsoft, permitindo que clientes governamentais e de defesa usem o ONTAP para gerenciamento, proteção e recuperação de desastres de dados, dando suporte a cargas de trabalho de segurança nacional. Entre em contato com a sua equipe de contas NetApp para participar.</block>
-  <block id="9a4d5529d16b869118217275b6da762d" category="paragraph">Para obter mais informações, consulte a documentação do Azure:</block>
-  <block id="985c02ef44894c5b9eb81c7ef41befb6" category="inline-link">O Azure Government Secret</block>
-  <block id="97003784d2f5493688983ca3efa74e68" category="list-text"><block ref="97003784d2f5493688983ca3efa74e68" category="inline-link-rx"></block></block>
-  <block id="68e1f1aba2e1561ee3226c9bcfef5ee1" category="inline-link">Azure Government Top Secret</block>
-  <block id="3a487e075186bbd01e8a952b88b55326" category="list-text"><block ref="3a487e075186bbd01e8a952b88b55326" category="inline-link-rx"></block></block>
-  <block id="5e6b403f3ce4af919738fd94fe35d2d0" category="section-title">02 de setembro de 2026</block>
   <block id="6b0c5ff3fb3e79b447864ea93e74e781" category="doc">Aviso de descontinuação para Máquina Virtual</block>
   <block id="84de9715d135be833103283dc9df0296" category="section-title">14 de setembro de 2026</block>
   <block id="e4c84482ee4555ae482d96b91322224c" category="doc">Melhorias gerais</block>
@@ -237,8 +229,6 @@
   <block id="ffc6d9152a780992794d0684b51c6723" category="section-title">O modo privado 4.10.0 é compatível com o Red Hat Enterprise Linux (RHEL) 9.6</block>
   <block id="e8df4a2f18a880c577818fb8618fed77" category="inline-link-macro">Saiba mais sobre os requisitos de host para o modo privado</block>
   <block id="a40f09cfdf03cc6659d4d7e08024fda0" category="paragraph">O modo privado agora pode ser instalado e executado no Red Hat Enterprise Linux (RHEL) 9.6, oferecendo aos usuários o sistema operacional mais recente compatível para maior segurança e desempenho.<block ref="0ce7e93392d1f71f6b7bb5b508ff4113" category="inline-link-macro-rx"></block></block>
-  <block id="2c35e19e5a880895a1f3f6748fe75e56" category="inline-link">Nuvem para missões do governo dos EUA</block>
-  <block id="28426dd827c38f71cac9fa79f418b6f0" category="list-text"><block ref="28426dd827c38f71cac9fa79f418b6f0" category="inline-link-rx"></block></block>
   <block id="74bc5d714652a3ae18c64ee93e4ba085" category="section-title">30 de setembro de 2026</block>
   <block id="935253a377b19143ee00ca184dec844f" category="paragraph">Nesta versão, as cargas de trabalho do ONTAP Volumes introduzem as seguintes melhorias em pré-visualização:</block>
   <block id="cd4f576093d5ac341dfcb0aaa95386df" category="list-text">*Cancelar tarefas de restauração de volumes*: agora você pode cancelar tarefas de restauração de volumes do ONTAP em andamento na página de monitoramento de tarefas, facilitando o gerenciamento de tarefas de longa duração ou lentas.</block>
@@ -706,4 +696,21 @@
   <block id="1de74b7685e7aad23258e625cc681a0d" category="inline-link-macro">Configure o Cloud Volumes ONTAP com um limite de dados do Google Cloud</block>
   <block id="b6b2402d997efaac3060807bba3af979" category="paragraph">Para obter mais informações, consulte <block ref="1f2f33fb24c0e296fb8e52684f3b238e" category="inline-link-macro-rx"></block>.</block>
   <block id="90ceac0af0bf2412e854b9a7e499c868" category="section-title">30 de novembro de 2026</block>
+  <block id="67ca9a0fbdb1bf4175c95f742faa5f47" category="doc">Suporte à implantação local e à versão GA do NetApp Console</block>
+  <block id="098339c27d0be5b3f8fd9993cd80e708" category="paragraph">Nesta versão, o NetApp Backup and Recovery agora oferece suporte à versão GA da implantação local do NetApp Console para todas as cargas de trabalho. A implantação local do NetApp Console é uma implantação autônoma do NetApp Console que você pode instalar na sua própria infraestrutura. A versão GA traz os seguintes novos recursos:</block>
+  <block id="b91f291cb8c976137f88609b9cc73450" category="list-text">*Amazon S3 como destino de backup*: agora você pode fazer backup de volumes ONTAP locais, incluindo volumes FlexGroup, no Amazon S3 e restaurá-los a partir desses backups. Você pode criar um novo bucket ou usar um existente e usar o DataLock para proteger os backups contra exclusão e modificação.</block>
+  <block id="144e2fcf20ec794a4782201b99ebe190" category="list-text">*Azure Blob storage como destino de backup*: agora você pode fazer backup de volumes locais do ONTAP, incluindo volumes FlexGroup, no Azure Blob storage e restaurá-los desses backups. Você pode criar uma nova conta de armazenamento ou usar uma existente.</block>
+  <block id="434903ff47fd7731f2f6f83c72de31b6" category="list-text">*storage de objetos compatível com S3 como destino de backup*: agora você pode fazer backup de volumes ONTAP locais em storage de objetos compatível com S3 de terceiros, como Wasabi ou MinIO, além do StorageGRID e do ONTAP S3. O DataLock, o arquivamento e as configurações do MetroCluster não são compatíveis com storage de objetos compatível com S3.</block>
+  <block id="793163208af6ed49102342cc707d204d" category="list-text">*Arquivamento do StorageGRID para AWS ou Azure*: agora você pode armazenar em camadas backups mais antigos do StorageGRID no Amazon S3 (S3 Glacier ou S3 Glacier Deep Archive) ou no armazenamento de Blobs do Azure para retenção de longo prazo com menor custo.</block>
+  <block id="a2d6553cbd29fbce765f60dd1752c33f" category="list-text">*Suporte do AWS PrivateLink*: agora você pode enviar o tráfego de backup para a Amazon S3 por meio de um endpoint de interface privada do S3 na sua VPC, em vez do endpoint público do S3.</block>
+  <block id="35b5807bec4382aaf4dbf481f0f91b54" category="list-text">*Suporte ao Azure Private Link*: NetApp Backup and Recovery agora pode criar um endpoint privado do Azure para a conta de armazenamento em uma sub-rede de sua escolha, para que o tráfego de backup permaneça na sua rede privada.</block>
+  <block id="1226814803f16fd6fa267c1b385b3e70" category="list-text">*Suporte a proxy*: o NetApp Backup and Recovery agora pode enviar tráfego de nuvem por meio do proxy que você configurar na implantação local do NetApp Console. Há suporte para proxies explícitos com ou sem login e para proxies explícitos que inspecionam o tráfego TLS usando seu certificado de CA. Proxies transparentes não são suportados.</block>
+  <block id="1f6abd17810c5eb72945cc33eeb38a8b" category="list-text">*Catálogo de índices em um volume NFS do ONTAP*: Agora você pode armazenar o catálogo de índices usado pelo o ONTAP Volumes Search &amp; Restore em um volume NFS do ONTAP de sua escolha, em vez de no armazenamento local do cluster de implantação local do NetApp Console.</block>
+  <block id="1fb13f11d46975ea7eb501507d354153" category="paragraph">O Google Cloud Storage não é compatível como destino de backup na implantação local do NetApp Console.</block>
+  <block id="559d912b44ff1cafa5bcdee1d3a05238" category="inline-link">NetApp Console documentação de implantação local</block>
+  <block id="5ee6a785963193c89bfa43f16cf1e165" category="paragraph">Para obter detalhes sobre a implantação local do NetApp Console, consulte o<block ref="e835725378f44b4c4e32afb093ffbc5e" category="inline-link-rx"></block>.</block>
+  <block id="7d044ca02faad5d4a4e7a3b6689c21d9" category="section-title">Aprimoramento de cargas de trabalho do Kubernetes</block>
+  <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">Nesta versão, o NetApp Backup and Recovery apresenta o seguinte aprimoramento para cargas de trabalho do Kubernetes:</block>
+  <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*Suporte com disponibilidade geral para recursos isolados*: se você estiver executando o NetApp Backup and Recovery na implantação local do NetApp Console, poderá descobrir, proteger e restaurar recursos do Kubernetes isolados. Esse recurso não está mais em versão prévia e agora está em disponibilidade geral para esta versão.</block>
+  <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">01 de dezembro de 2026</block>
 </blocks>
