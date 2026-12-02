@@ -1519,6 +1519,6 @@ Para obter mais informações, consulte link:https://docs.netapp.com/us-en/data-
 
 ==== Aviso de descontinuação para Máquina Virtual
 
-O recurso de Virtual Machine será descontinuado no Digital Advisor em janeiro de 2027.
+947172fbf1812b374d2eb98557cca1c0
 
 Para dúvidas ou para compartilhar comentários, envie um e-mail para mailto:ng-activeiq-feedback@netapp.com[entre em contato com a equipe do Active IQ].

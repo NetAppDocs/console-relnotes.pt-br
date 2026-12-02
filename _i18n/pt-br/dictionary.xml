@@ -718,7 +718,6 @@
   <block id="1576c230e975b1cc84b8464d8c0285f2" category="inline-link-macro">instalar o NetApp Console local</block>
   <block id="8046030f8008aef6c34bd885054082ba" category="inline-link-macro">Saiba mais sobre recuperação de desastres</block>
   <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">Para começar a usar o NetApp Console local, consulte <block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>. Para ver os requisitos específicos do Disaster Recovery, consulte <block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>.</block>
-  <block id="a9774b702d96b0f62f2adc957df15d01" category="paragraph">O recurso de Virtual Machine será descontinuado no Digital Advisor em janeiro de 2027.</block>
   <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">Cargas de trabalho do Oracle Database compatíveis com a disponibilidade geral (GA)</block>
   <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">O suporte para cargas de trabalho do Oracle Database não está mais em status de Preview e agora está disponível de forma geral (GA) no NetApp Backup and Recovery.</block>
 </blocks>
