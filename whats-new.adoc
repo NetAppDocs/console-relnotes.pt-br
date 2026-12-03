@@ -71,6 +71,14 @@ Para obter detalhes sobre como proteger cargas de trabalho do Kubernetes, consul
 
 
 
+==== Cargas de trabalho do Oracle Database compatíveis com a disponibilidade geral (GA)
+
+O suporte para cargas de trabalho do Oracle Database não está mais em status de Preview e agora está disponível de forma geral (GA) no NetApp Backup and Recovery.
+
+Para obter detalhes sobre como proteger cargas de trabalho do Oracle Database, consulte  https://docs.netapp.com/us-en/data-services-backup-recovery/br-use-oracle-protect-overview.html["Saiba mais sobre como proteger as cargas de trabalho do Oracle Database com NetApp Backup and Recovery"^].
+
+
+
 [[disaster-recovery]]
 === Recuperação de desastres
 
@@ -1511,6 +1519,6 @@ Para obter mais informações, consulte link:https://docs.netapp.com/us-en/data-
 
 ==== Aviso de descontinuação para Máquina Virtual
 
-O recurso de Máquina Virtual será descontinuado no Digital Advisor em outubro de 2026.
+O recurso de Virtual Machine será descontinuado no Digital Advisor em janeiro de 2027.
 
 Para dúvidas ou para compartilhar comentários, envie um e-mail para mailto:ng-activeiq-feedback@netapp.com[entre em contato com a equipe do Active IQ].
